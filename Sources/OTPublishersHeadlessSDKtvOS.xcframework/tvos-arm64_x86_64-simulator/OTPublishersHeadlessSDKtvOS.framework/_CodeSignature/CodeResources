@@ -6,7 +6,7 @@
 	<dict>
 		<key>Assets.car</key>
 		<data>
-		V/mXNHDnWNPv31/3aF1BQVCvfN4=
+		aHmx9Al9dNvVnMcgpzhBkSObtMs=
 		</data>
 		<key>ConsentUINative.storyboardc/AB5-Ao-HDV-view-Otw-Lv-HNA.nib</key>
 		<data>
@@ -18,11 +18,11 @@
 		</data>
 		<key>ConsentUINative.storyboardc/IQY-mF-Se4-view-Eky-2L-KEy.nib</key>
 		<data>
-		Gr+i3/KsuC2/xOFykbfgr9bP4lU=
+		GINxNm2FJygiH45oM+4CUJ3A8OY=
 		</data>
 		<key>ConsentUINative.storyboardc/Info.plist</key>
 		<data>
-		sS2CLpLBvkQKMO9LtFKWrkYUhpY=
+		bVFJ8bBuT7SV6LDvLaN3tva4T6w=
 		</data>
 		<key>ConsentUINative.storyboardc/NfY-Q5-nhX-view-AhU-Zb-H7v.nib</key>
 		<data>
@@ -30,7 +30,7 @@
 		</data>
 		<key>ConsentUINative.storyboardc/Oag-hO-eh8-view-Ij5-y7-FkJ.nib</key>
 		<data>
-		NOSvIpisriuW3YAiBRJm3AxK9II=
+		GW5cn187bmRMwiQAivAIAQhda+s=
 		</data>
 		<key>ConsentUINative.storyboardc/UINavigationController-fop-GT-4rP.nib</key>
 		<data>
@@ -38,7 +38,7 @@
 		</data>
 		<key>ConsentUINative.storyboardc/UIViewController-AB5-Ao-HDV.nib</key>
 		<data>
-		un34AP7jGZyWPsyJOLTwVV75fbU=
+		jjN8LthxOrFLKmYdoNy/v6nYC3o=
 		</data>
 		<key>ConsentUINative.storyboardc/UIViewController-HVf-VH-gz5.nib</key>
 		<data>
@@ -58,7 +58,7 @@
 		</data>
 		<key>ConsentUINative.storyboardc/UIViewController-bD6-m1-i5a.nib</key>
 		<data>
-		jhuuFIbY4Oi/dKnQMPx3+SEVVEY=
+		WdaKc0/OrkJSsGLLq+l75e3Y5gs=
 		</data>
 		<key>ConsentUINative.storyboardc/UIViewController-gk3-4r-9Zb.nib</key>
 		<data>
@@ -78,7 +78,7 @@
 		</data>
 		<key>ConsentUINative.storyboardc/bD6-m1-i5a-view-Dt7-Ft-leZ.nib</key>
 		<data>
-		soILrL3KW2Dgk5bQqEmm3rdM5HU=
+		MWjkrpn1Lzh74AqjzxM7nSucVn4=
 		</data>
 		<key>ConsentUINative.storyboardc/bannerViewController.nib</key>
 		<data>
@@ -86,7 +86,11 @@
 		</data>
 		<key>ConsentUINative.storyboardc/eqJ-Gb-hzA-view-4cM-1D-M7U.nib</key>
 		<data>
-		Wkva0fsyEx/Vg6wVjPdIrNoSwUY=
+		ZGRQ9hVJ71+L2umEVCt14fNiGmA=
+		</data>
+		<key>ConsentUINative.storyboardc/gOO-tv-VC-view-gOO-tv-View.nib</key>
+		<data>
+		gnmwW1apD7DAXHtxEVgLXXpMyUw=
 		</data>
 		<key>ConsentUINative.storyboardc/gk3-4r-9Zb-view-1TY-pR-8oi.nib</key>
 		<data>
@@ -94,7 +98,7 @@
 		</data>
 		<key>ConsentUINative.storyboardc/gmY-uU-mEE-view-Rvj-1n-dhE.nib</key>
 		<data>
-		F9V/6BnpOcuHu46cO8RZwi61s/o=
+		poMXd8hE0sGLv6fDW7mhTBBk8iQ=
 		</data>
 		<key>ConsentUINative.storyboardc/goG-fZ-3QE-view-feX-CY-MMf.nib</key>
 		<data>
@@ -110,11 +114,15 @@
 		</data>
 		<key>ConsentUINative.storyboardc/pcViewController.nib</key>
 		<data>
-		1ZGZmlb1Rr8VhYyrWpD4JbtXI2Q=
+		Sy6QkmBsbBv21/DvESZRGfuK2Yw=
 		</data>
 		<key>ConsentUINative.storyboardc/permissionConsentVC.nib</key>
 		<data>
 		oW7s0upgQOlmM2YakhricWpTQZI=
+		</data>
+		<key>ConsentUINative.storyboardc/showGlobalOptOutView.nib</key>
+		<data>
+		E39U3D8LP0h01PbrH7rswZ2dIso=
 		</data>
 		<key>ConsentUINative.storyboardc/uEL-97-XDy-view-TVy-Ab-hbx.nib</key>
 		<data>
@@ -122,63 +130,59 @@
 		</data>
 		<key>ConsentUINative.storyboardc/vDl-D8-gxi-view-Mjh-Pm-ne3.nib</key>
 		<data>
-		YvKtoRjV5RrDyexZROYqkI6097U=
+		fSA8e6l8UzIgnI4AB3yvmaFSzrA=
 		</data>
 		<key>Headers/OTPublishersHeadlessSDKtvOS-Swift.h</key>
 		<data>
-		AXldL7jZssQmXHva2LuQ8geaID8=
+		JJXIgEXPKt4S917nhgRYzQSRwNg=
 		</data>
 		<key>Headers/OTPublishersHeadlessSDKtvOS.h</key>
 		<data>
-		4v7a+MFpg/5/tIu/ddImp8S6oNI=
-		</data>
-		<key>Headers/TCF2Encoder.h</key>
-		<data>
-		ZgD0JLuO2ff8YmUYzYnTMnWGZHQ=
+		HCk9y2cgK0clQCnlxgqLXpOJ/rA=
 		</data>
 		<key>Info.plist</key>
 		<data>
-		HO79MhF5Lca4B74jWCU32ds3VGw=
+		47rNmYbrLVp7pY1ZIB3X9Nc8CU4=
 		</data>
 		<key>Modules/OTPublishersHeadlessSDKtvOS.swiftmodule/arm64-apple-tvos-simulator.abi.json</key>
 		<data>
-		4SH2mWCq4B9CvUthMXjKBQq2ykY=
+		Baoe2MkxI26hAjLfgWKhIS5I/XE=
 		</data>
 		<key>Modules/OTPublishersHeadlessSDKtvOS.swiftmodule/arm64-apple-tvos-simulator.private.swiftinterface</key>
 		<data>
-		IdTdcQTtaDN7t1Zk/Ed+UmYj0Z0=
+		ZTHFYU0nnmT8wN2/bbR9jW9A3iA=
 		</data>
 		<key>Modules/OTPublishersHeadlessSDKtvOS.swiftmodule/arm64-apple-tvos-simulator.swiftdoc</key>
 		<data>
-		3nc7QsT/hmC1srbuITpEnueM8To=
+		LX9FgFkiF19Q6v+T8gJrgE8k3bQ=
 		</data>
 		<key>Modules/OTPublishersHeadlessSDKtvOS.swiftmodule/arm64-apple-tvos-simulator.swiftinterface</key>
 		<data>
-		IdTdcQTtaDN7t1Zk/Ed+UmYj0Z0=
+		ZTHFYU0nnmT8wN2/bbR9jW9A3iA=
 		</data>
 		<key>Modules/OTPublishersHeadlessSDKtvOS.swiftmodule/arm64-apple-tvos-simulator.swiftmodule</key>
 		<data>
-		gXQWTaWuv2pRwhezrMupqyTX/54=
+		qABceTsdjlh3RmyAc/6A0i46aQE=
 		</data>
 		<key>Modules/OTPublishersHeadlessSDKtvOS.swiftmodule/x86_64-apple-tvos-simulator.abi.json</key>
 		<data>
-		4SH2mWCq4B9CvUthMXjKBQq2ykY=
+		Baoe2MkxI26hAjLfgWKhIS5I/XE=
 		</data>
 		<key>Modules/OTPublishersHeadlessSDKtvOS.swiftmodule/x86_64-apple-tvos-simulator.private.swiftinterface</key>
 		<data>
-		s6rjdRgxXtVbU3kLiUb3WHqwx5c=
+		xJAZJPUdPnYZvxbw2TeIRDfCNxU=
 		</data>
 		<key>Modules/OTPublishersHeadlessSDKtvOS.swiftmodule/x86_64-apple-tvos-simulator.swiftdoc</key>
 		<data>
-		GyDbV1gBG/o2iNMdAc0PUQvQ6vk=
+		0Lo0sJaQBNSTZipNcE51vVmlggk=
 		</data>
 		<key>Modules/OTPublishersHeadlessSDKtvOS.swiftmodule/x86_64-apple-tvos-simulator.swiftinterface</key>
 		<data>
-		s6rjdRgxXtVbU3kLiUb3WHqwx5c=
+		xJAZJPUdPnYZvxbw2TeIRDfCNxU=
 		</data>
 		<key>Modules/OTPublishersHeadlessSDKtvOS.swiftmodule/x86_64-apple-tvos-simulator.swiftmodule</key>
 		<data>
-		4P/F7dgKSJ/i41xRsB7kMsky6dA=
+		sbexlhysPqaHuCUzAyBaLbg5RHE=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -192,10 +196,6 @@
 		<data>
 		UJVvW7jpEm6ENQUP1qEMCSfSzNk=
 		</data>
-		<key>SnackBarView.nib</key>
-		<data>
-		+lVRXE5qGGdFLJsp5YvemiJ0z38=
-		</data>
 	</dict>
 	<key>files2</key>
 	<dict>
@@ -203,7 +203,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			Gm1G4s4c4hd2N5wcydCc1ughyoYlCBW7OiJWfNCKg/0=
+			fNrF3JUcVnPRw+eaOINBcGa3Qx3iuwHEpVgOJXPe+t8=
 			</data>
 		</dict>
 		<key>ConsentUINative.storyboardc/AB5-Ao-HDV-view-Otw-Lv-HNA.nib</key>
@@ -224,14 +224,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			eMEezR9OgMv7jkIkooBuydUz76Y5ADzk4jQY/kono2Q=
+			pR7vMbLXvreta/Wm/w0OL/Cgh4UF451L/SefyrO//H0=
 			</data>
 		</dict>
 		<key>ConsentUINative.storyboardc/Info.plist</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			QXmTZpnZ36RbyCZTY3fGMRLH9+VilahxMuu8aF+ei2s=
+			8mluZneRjf3suc1oGiMpmuwY2J02tFOd5RNxy0GWsfs=
 			</data>
 		</dict>
 		<key>ConsentUINative.storyboardc/NfY-Q5-nhX-view-AhU-Zb-H7v.nib</key>
@@ -245,7 +245,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			32b5/CTrhPELNjaztSYkVu3/0fHVomRQ2CGndvyz6fw=
+			GZ0N+3vkx3INpHBn3d+bf/WbHBcBmlVDciQmP07G9Hs=
 			</data>
 		</dict>
 		<key>ConsentUINative.storyboardc/UINavigationController-fop-GT-4rP.nib</key>
@@ -259,7 +259,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			n1eWx2yoJ2tj0CH5v9YOUyorFQBNfTCEhwcasDx5+9k=
+			s5LQPEgTJeSBnJpLp66nXhmrfOccN2g0OVBf5nrogYQ=
 			</data>
 		</dict>
 		<key>ConsentUINative.storyboardc/UIViewController-HVf-VH-gz5.nib</key>
@@ -294,7 +294,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			LWP2u/L3MQfajvO1Ojkj7+OZqZFrwcpl8DEtBH2z95M=
+			vvqSUaFKsZlc9NlV9OjQHoEXa2TMD5sW1fnYaf4fYkE=
 			</data>
 		</dict>
 		<key>ConsentUINative.storyboardc/UIViewController-gk3-4r-9Zb.nib</key>
@@ -329,7 +329,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			wqAx6eTUBWg1guBowyQhd+RDa5CqmKZtutBPk31plB8=
+			zsYn+z3gOFE/TYZKMi8ZZ5ZWdafE2Qsl6zPnGAPBOic=
 			</data>
 		</dict>
 		<key>ConsentUINative.storyboardc/bannerViewController.nib</key>
@@ -343,7 +343,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			bWzKxKGBPf6wUHcsjGpFxM9youfARTnXhABMTsaH93g=
+			hkgTZebpLAbz4NWGbjSlA2Ia76QBuHwSgmqFL52CSoU=
+			</data>
+		</dict>
+		<key>ConsentUINative.storyboardc/gOO-tv-VC-view-gOO-tv-View.nib</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			IdXFTMBKaPthR4SGVNKpz5TAVM2TSHUBT7ZCv/sRd9I=
 			</data>
 		</dict>
 		<key>ConsentUINative.storyboardc/gk3-4r-9Zb-view-1TY-pR-8oi.nib</key>
@@ -357,7 +364,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			73zk5dHfOE9Y879k1iPhBtA1ImbnsmC53BMSm4kPXNc=
+			+SyfhUDbi331RJAuKjPkDc0Zbj9VPuDz2MsTvD9k8l0=
 			</data>
 		</dict>
 		<key>ConsentUINative.storyboardc/goG-fZ-3QE-view-feX-CY-MMf.nib</key>
@@ -385,7 +392,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			NYL3lDuLH031KpOCGov+eqNYQrJfanW6jKqFJeRrOrI=
+			pmFrWGjA8XQgmIqaNtLtOScsxb8QXbqoi1YSP+bOyiE=
 			</data>
 		</dict>
 		<key>ConsentUINative.storyboardc/permissionConsentVC.nib</key>
@@ -393,6 +400,13 @@
 			<key>hash2</key>
 			<data>
 			xBcbAWB4U9nBYWo0CmU57Za+O0pP50tBVwbXl+46YNI=
+			</data>
+		</dict>
+		<key>ConsentUINative.storyboardc/showGlobalOptOutView.nib</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			0Fgi4r33QW27/DIMjkJRfCDqkUJSmKpSTwwR1pZFYm8=
 			</data>
 		</dict>
 		<key>ConsentUINative.storyboardc/uEL-97-XDy-view-TVy-Ab-hbx.nib</key>
@@ -406,98 +420,91 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			nvqX5dzrnUnMU/VoUm2Pa4x05o41MjXV20uk2W8T37E=
+			g81oSOoqvoC1VcUGpn3eiPfCt0XnCkaMCdQ350BYl0Q=
 			</data>
 		</dict>
 		<key>Headers/OTPublishersHeadlessSDKtvOS-Swift.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			0MyqwLcpXYiTd/Db5O9MoOAk1UPs7AhI5iorp+J73Ik=
+			W2E0hBB6Q9tasnhLlRUYLJbydtb4Or1RWJ2CH/lrj1s=
 			</data>
 		</dict>
 		<key>Headers/OTPublishersHeadlessSDKtvOS.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			42T3Pi6V6YDvxAgvkPmfFUiYd483Rgq3ORp8XCeiGW0=
-			</data>
-		</dict>
-		<key>Headers/TCF2Encoder.h</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			semvQpTPkXQJwDb3j1SgRUpPGFPA6VBaxACNuq1h4YQ=
+			PuRY7hnuMFwz+NYzApZE55GlhaA3fPxduaUMYnMOoo0=
 			</data>
 		</dict>
 		<key>Modules/OTPublishersHeadlessSDKtvOS.swiftmodule/arm64-apple-tvos-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Tek6HcugUMyyVBNxfrXzImTGvS9oWUfNVw24QFmdbMA=
+			WLqRt9oRGg2kFchnCMvv/gdtFOVQ+UKU7Rw26o0DLyM=
 			</data>
 		</dict>
 		<key>Modules/OTPublishersHeadlessSDKtvOS.swiftmodule/arm64-apple-tvos-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			rlKlMTXfV490CRbxMjdknCrazuL2SAoNRrzZXcSG69s=
+			xgs+d0pc+2iUYzUzlLH/gRDSYDR5ZrS1D+9dmMwkLrM=
 			</data>
 		</dict>
 		<key>Modules/OTPublishersHeadlessSDKtvOS.swiftmodule/arm64-apple-tvos-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			L25vNqaAaOao7MAILyJnzhRcE1fORJ3t/YBB4aSIHVY=
+			t/Z5aQEO3y/zx2p3qfnQ3JBZhI1Gg8cr3nEIhErrsIs=
 			</data>
 		</dict>
 		<key>Modules/OTPublishersHeadlessSDKtvOS.swiftmodule/arm64-apple-tvos-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			rlKlMTXfV490CRbxMjdknCrazuL2SAoNRrzZXcSG69s=
+			xgs+d0pc+2iUYzUzlLH/gRDSYDR5ZrS1D+9dmMwkLrM=
 			</data>
 		</dict>
 		<key>Modules/OTPublishersHeadlessSDKtvOS.swiftmodule/arm64-apple-tvos-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			oIHBTojw5/3DKxUqJQshQQGtOIYqjI32RqfxSIqGpGo=
+			U5BnOAEKRu1xb+V6qN4+7ZkEGEETgX+DP54LFKz+cyw=
 			</data>
 		</dict>
 		<key>Modules/OTPublishersHeadlessSDKtvOS.swiftmodule/x86_64-apple-tvos-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Tek6HcugUMyyVBNxfrXzImTGvS9oWUfNVw24QFmdbMA=
+			WLqRt9oRGg2kFchnCMvv/gdtFOVQ+UKU7Rw26o0DLyM=
 			</data>
 		</dict>
 		<key>Modules/OTPublishersHeadlessSDKtvOS.swiftmodule/x86_64-apple-tvos-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			srKpDtQ30KKOMOnOhXIsuYFCZDqto6itL64C/fTXin4=
+			j+vQDLHHrWZSKpmdZJnDzo9pjfelYTogXxS2iBL5U7Y=
 			</data>
 		</dict>
 		<key>Modules/OTPublishersHeadlessSDKtvOS.swiftmodule/x86_64-apple-tvos-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			iuQT5ApRJZ5npGd5IEzXrlCPyBjhkdpyvOpntuy6IKw=
+			5IPLl8AbRoooboXxqelX83UmaOCp5o0Z7sL9V+WHhkI=
 			</data>
 		</dict>
 		<key>Modules/OTPublishersHeadlessSDKtvOS.swiftmodule/x86_64-apple-tvos-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			srKpDtQ30KKOMOnOhXIsuYFCZDqto6itL64C/fTXin4=
+			j+vQDLHHrWZSKpmdZJnDzo9pjfelYTogXxS2iBL5U7Y=
 			</data>
 		</dict>
 		<key>Modules/OTPublishersHeadlessSDKtvOS.swiftmodule/x86_64-apple-tvos-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			pnSw26RHmjx+Aphq02/QtGUfX+4g8ov5Fosx4WO0FA4=
+			XUduDf52GohYcsPf/9+kiAFG6YVMqbKe8eIhb4x6ik0=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
@@ -519,13 +526,6 @@
 			<key>hash2</key>
 			<data>
 			NgfzGV2DI8NMjUUUCj3A9e5uVfY9H20fwQjXbJolkwI=
-			</data>
-		</dict>
-		<key>SnackBarView.nib</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			wm/Psjc8qXb5FwIeyyDl45jZMTw8aDvLk2CZq3pPvGc=
 			</data>
 		</dict>
 	</dict>
